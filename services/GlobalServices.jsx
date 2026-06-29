@@ -47,15 +47,15 @@ export const ConvertTextToSpeech = async (text, expertName) => {
         // Map expert names to Deepgram voices
         const voiceMap = {
             // old names (for compatibility)
-            'Matthew': 'aura-helios-en',
-            'Joanna': 'aura-luna-en', 
+            'Matthew': 'aura-2-helios-en',
+            'Joanna': 'aura-2-luna-en', 
             // new names
-            'Ethan': 'aura-helios-en',
-            'Sofia': 'aura-luna-en',
-            'Justin': 'aura-zeus-en',
-            'Amy': 'aura-stella-en',
-            'Brian': 'aura-zeus-en',
-            'default': 'aura-asteria-en'
+            'Ethan': 'aura-2-helios-en',
+            'Sofia': 'aura-2-luna-en',
+            'Justin': 'aura-2-zeus-en',
+            'Amy': 'aura-2-stella-en',
+            'Brian': 'aura-2-zeus-en',
+            'default': 'aura-2-asteria-en'
         };
 
         const voice = voiceMap[expertName] || voiceMap.default;
