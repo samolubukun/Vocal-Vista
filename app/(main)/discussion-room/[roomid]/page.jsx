@@ -94,12 +94,12 @@ function DiscussionRoom() {
 
     // Voice Map for Experts
     const voiceMap = {
-        'Ethan': 'aura-helios-en',
-        'Sofia': 'aura-luna-en',
-        'Justin': 'aura-zeus-en',
-        'Amy': 'aura-stella-en',
-        'Brian': 'aura-zeus-en',
-        'default': 'aura-asteria-en'
+        'Ethan': 'aura-2-helios-en',
+        'Sofia': 'aura-2-luna-en',
+        'Justin': 'aura-2-zeus-en',
+        'Amy': 'aura-2-stella-en',
+        'Brian': 'aura-2-zeus-en',
+        'default': 'aura-2-asteria-en'
     };
 
     useEffect(() => {
