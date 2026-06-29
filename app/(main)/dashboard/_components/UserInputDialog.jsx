@@ -72,7 +72,7 @@ function UserInputDialog({children, coachingOption}) {
     return (
       <Dialog open={openDialog} onOpenChange={setOpenDialog}>
         <DialogTrigger asChild>{children}</DialogTrigger>
-        <DialogContent className="max-w-lg rounded-3xl p-6 md:p-8 w-[92vw] sm:w-full">
+        <DialogContent className="max-w-lg rounded-3xl p-6 md:p-8 w-[92vw] sm:w-full max-h-[95vh] overflow-y-auto">
           <DialogHeader className="text-left mb-2">
             <DialogTitle className="text-2xl font-extrabold tracking-tight text-foreground flex items-center gap-2">
               <span>{coachingOption.name}</span>
@@ -152,7 +152,7 @@ function UserInputDialog({children, coachingOption}) {
                                   value={jobTitle}
                                   onChange={(e) => setJobTitle(e.target.value)}
                                   className="w-full px-3 py-2 rounded-xl border border-border bg-background text-foreground text-sm focus:outline-none focus:ring-1 focus:ring-purple-500"
-                              />
+                                />
                           </div>
                           <div className="grid grid-cols-2 gap-3">
                               <div>
@@ -188,7 +188,7 @@ function UserInputDialog({children, coachingOption}) {
                       </h2>
                       <Textarea 
                         placeholder="e.g. Preparing for a senior engineer system design interview, or overcoming public speaking fillers..." 
-                        className="min-h-[90px] rounded-xl border-border bg-muted/20 focus-visible:ring-primary text-foreground text-sm" 
+                        className="min-h-[90px] max-h-[180px] overflow-y-auto rounded-xl border-border bg-muted/20 focus-visible:ring-primary text-foreground text-sm" 
                         onChange={(e)=>setTopic(e.target.value)}
                       />
                   </div>
