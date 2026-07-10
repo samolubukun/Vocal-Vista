@@ -94,12 +94,12 @@ function DiscussionRoom() {
 
     // Voice Map for Experts
     const voiceMap = {
-        'Ethan': 'aura-2-helios-en',
-        'Sofia': 'aura-2-luna-en',
-        'Justin': 'aura-2-zeus-en',
-        'Amy': 'aura-2-stella-en',
-        'Brian': 'aura-2-zeus-en',
-        'default': 'aura-2-asteria-en'
+        'Ethan': 'aura-helios-en',
+        'Sofia': 'aura-luna-en',
+        'Justin': 'aura-zeus-en',
+        'Amy': 'aura-stella-en',
+        'Brian': 'aura-zeus-en',
+        'default': 'aura-asteria-en'
     };
 
     useEffect(() => {
@@ -441,6 +441,8 @@ function DiscussionRoom() {
                         }
                     }
                 };
+
+                console.log("🎙️ Welcome event! Configuring agent with settings:", JSON.stringify(settings, null, 2));
  
                 agentClient.configure(settings);
             });
@@ -497,8 +499,8 @@ function DiscussionRoom() {
             });
  
             agentClient.on(AgentEvents.Error, (err) => {
-                console.error("❌ Agent error:", err);
-                const errMsg = err?.message || JSON.stringify(err) || "Unknown connection error";
+                console.error("❌ Agent error details:", err);
+                const errMsg = err?.message || err?.description || (err && typeof err === 'object' ? JSON.stringify(err, Object.getOwnPropertyNames(err)) : String(err)) || "Unknown connection error";
                 toast(`Agent error: ${errMsg}`);
             });
  
