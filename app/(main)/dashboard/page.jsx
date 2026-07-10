@@ -19,7 +19,7 @@ function Dashboard() {
             
             <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-6 pb-4 border-b border-border/40">
                 <div className="space-y-1">
-                    <h2 className="text-xl font-extrabold text-foreground flex items-center gap-2">
+                    <h2 className="text-xl font-bold font-serif text-foreground flex items-center gap-2">
                         <Award className="w-5.5 h-5.5 text-primary" />
                         <span>🏆 Speaking Mastery & Badge Milestones</span>
                     </h2>
@@ -136,7 +136,7 @@ function Dashboard() {
         </div>
 
         <div id="activity-logs" className='border-t border-border pt-12 scroll-mt-20'>
-            <h2 className='text-2xl font-bold text-foreground mb-6'>Your Activity</h2>
+            <h2 className='text-2xl font-bold font-serif text-foreground mb-6'>Your Activity</h2>
             <div className='grid grid-cols-1 lg:grid-cols-2 gap-8'>
                 <div className='bg-card border border-border rounded-3xl p-6 hover:shadow-md transition-shadow bg-gradient-to-b from-card to-muted/5'>
                     <History limit={5} />

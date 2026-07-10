@@ -47,7 +47,7 @@ function FeatureAssistants() {
                         <Sparkles className='w-5 h-5 text-primary' />
                         <h2 className='font-medium text-muted-foreground'>My Workspace</h2>
                     </div>
-                    <h2 className='text-3xl md:text-4xl font-bold text-foreground tracking-tight'>
+                    <h2 className='text-3xl md:text-4xl font-bold font-serif text-foreground tracking-tight'>
                         Welcome back, {user?.displayName || 'Coach'}
                     </h2>
                     <p className='text-muted-foreground mt-1 text-sm sm:text-base'>Choose a coaching mode to begin your session</p>
