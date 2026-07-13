@@ -451,7 +451,7 @@ function DiscussionRoom() {
                 setConnected(true);
                 setEnableMic(true);
                 setLoading(false);
-                toast('Connected to Deepgram Voice Agent!');
+                toast('Connected to Vocal Vista Voice Agent!');
  
                 // Start Streaming Microphone input
                 startMicStream(agentClient);
