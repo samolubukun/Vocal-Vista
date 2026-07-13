@@ -72,7 +72,7 @@ function UserInputDialog({children, coachingOption}) {
     return (
       <Dialog open={openDialog} onOpenChange={setOpenDialog}>
         <DialogTrigger asChild>{children}</DialogTrigger>
-        <DialogContent className="max-w-lg rounded-3xl p-6 md:p-8 w-[92vw] sm:w-full max-h-[95vh] overflow-y-auto">
+        <DialogContent className="max-w-lg rounded-3xl p-6 md:p-8 w-[92vw] sm:w-full max-h-[95vh] overflow-y-auto no-scrollbar">
           <DialogHeader className="text-left mb-2">
             <DialogTitle className="text-2xl font-extrabold tracking-tight text-foreground flex items-center gap-2">
               <span>{coachingOption.name}</span>
