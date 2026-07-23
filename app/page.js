@@ -507,16 +507,15 @@ export default function LandingPage() {
                                 return (
                                     <div 
                                         key={index} 
-                                        className="relative md:sticky rounded-[28px] overflow-hidden border border-border shadow-md bg-card grid grid-cols-1 md:grid-cols-2 transition-all duration-300"
+                                        className="relative md:sticky top-auto md:top-[var(--sticky-top)] rounded-[28px] overflow-hidden border border-border shadow-md bg-card grid grid-cols-1 md:grid-cols-2 transition-all duration-300"
                                         style={{ 
-                                            // Desktop sticky stack overlay offsets, scrolling naturally on mobile
-                                            top: `calc(100px + ${index * 30}px)`
+                                            '--sticky-top': `calc(100px + ${index * 30}px)`
                                         }}
                                     >
                                         {/* Left half: Description */}
-                                        <div className="p-8 sm:p-12 bg-[#FAF8F5] relative flex flex-col justify-between items-start space-y-8 min-h-[280px]">
+                                        <div className="p-6 sm:p-8 md:p-12 bg-[#FAF8F5] relative flex flex-col justify-between items-start space-y-6 sm:space-y-8 min-h-[220px] sm:min-h-[280px] overflow-hidden">
                                             {/* Giant Serif Background Number - More visible */}
-                                            <span className="text-[150px] md:text-[200px] font-serif font-light text-primary/10 absolute right-8 top-[-30px] select-none pointer-events-none z-0">
+                                            <span className="text-[120px] sm:text-[150px] md:text-[200px] font-serif font-light text-primary/10 absolute right-4 sm:right-8 top-[-20px] sm:top-[-30px] select-none pointer-events-none z-0">
                                                 {index + 1}
                                             </span>
 
@@ -532,7 +531,7 @@ export default function LandingPage() {
                                         </div>
 
                                         {/* Right half: Cool Lavender-Purple side containing Light Mockup Preview */}
-                                        <div className="p-8 bg-[#F1EEFE] flex items-center justify-center min-h-[280px] border-t md:border-t-0 md:border-l border-border/60">
+                                        <div className="p-6 sm:p-8 bg-[#F1EEFE] flex items-center justify-center min-h-[200px] sm:min-h-[280px] border-t md:border-t-0 md:border-l border-border/60">
                                             <div className="w-full max-w-xs transform hover:scale-[1.03] transition-transform duration-300">
                                                 {step.preview}
                                             </div>
