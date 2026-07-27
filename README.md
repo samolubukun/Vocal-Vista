@@ -10,6 +10,12 @@
     <img src="https://img.shields.io/badge/Tailwind-CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white&labelColor=0C4A6E" alt="Tailwind" />
     <img src="https://img.shields.io/badge/Stack_Auth-Identity-F43F5E?style=for-the-badge&logo=auth0&logoColor=white&labelColor=881337" alt="Auth" />
   </p>
+
+  <p align="center">
+    <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square" alt="License" /></a>
+    <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-Welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+    <a href="CODE_OF_CONDUCT.md"><img src="https://img.shields.io/badge/Contributor%20Covenant-2.0-4ba51d.svg?style=flat-square" alt="Code of Conduct" /></a>
+  </p>
 </div>
 
 ### Real-Time Conversational Coaching & Speech Mastery
@@ -126,6 +132,27 @@ npm install
 # Start local server
 npm run dev
 ```
+
+---
+
+## 🤝 Contributing
+
+Contributions make the open-source community an incredible place to learn, inspire, and create. Any contributions you make are **greatly appreciated**!
+
+- Read our **[Contribution Guidelines](CONTRIBUTING.md)** for local setup, branching strategies, and commit rules.
+- Review our **[Code of Conduct](CODE_OF_CONDUCT.md)** to ensure a welcoming community environment.
+
+---
+
+## 🛡️ Security
+
+If you discover a security vulnerability within VocalVista, please review our **[Security Policy](SECURITY.md)** for responsible disclosure procedures.
+
+---
+
+## 📄 License
+
+Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for more details.
 
 ---
 *Built for real-time speech mastery.*
