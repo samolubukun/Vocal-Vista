@@ -9,7 +9,7 @@ import { useUser } from "@stackframe/stack";
 import { 
     Mic, BookOpen, Brain, Sparkles, Trophy, Users, Target, Zap, 
     ChevronRight, CheckCircle2, Star, Volume2, ShieldCheck, AudioLines, Sparkle,
-    ArrowRight, MessageSquare, Headphones, Award, Speech, BarChart3, ChevronDown, Check
+    ArrowRight, MessageSquare, Headphones, Award, Speech, BarChart3, ChevronDown, Check, Github
 } from 'lucide-react';
 
 export default function LandingPage() {
@@ -200,6 +200,16 @@ export default function LandingPage() {
                         </span>
                     </Link>
                     <div className="flex items-center gap-2 sm:gap-4 shrink-0">
+                        <a 
+                            href="https://github.com/samolubukun/Vocal-Vista" 
+                            target="_blank" 
+                            rel="noopener noreferrer" 
+                            className="flex items-center gap-2 px-3 sm:px-4 py-2 text-xs sm:text-sm font-semibold border border-border/80 rounded-2xl bg-card hover:bg-accent/10 transition-all text-foreground hover:border-primary/50"
+                            title="Star on GitHub"
+                        >
+                            <Github size={16} className="text-primary" />
+                            <span className="hidden sm:inline">Star on GitHub</span>
+                        </a>
                         {user ? (
                             <Button 
                                 onClick={handleGetStarted}
@@ -247,13 +257,15 @@ export default function LandingPage() {
                                     {user ? "Open App" : "Start Session Free"}
                                     <ChevronRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
                                 </Button>
-                                <Button 
-                                    variant="outline"
-                                    className="w-full sm:w-auto px-8 py-6 text-base rounded-2xl border-white/20 bg-white/5 hover:bg-white/10 text-white transition-all font-semibold cursor-pointer"
-                                    onClick={handleGetStarted}
+                                <a 
+                                    href="https://github.com/samolubukun/Vocal-Vista"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="w-full sm:w-auto px-8 py-4 text-base rounded-2xl border border-white/20 bg-white/5 hover:bg-white/10 text-white transition-all font-semibold cursor-pointer flex items-center justify-center gap-2.5"
                                 >
-                                    Meet the Coaches
-                                </Button>
+                                    <Github size={20} />
+                                    <span>GitHub Repository</span>
+                                </a>
                             </div>
                         </div>
 
@@ -698,6 +710,36 @@ export default function LandingPage() {
                     <p className="text-sm text-[#6B665E] max-w-md leading-relaxed">
                         Real-time AI voice coaching. Conversational flow practice with sub-second feedback.
                     </p>
+
+                    <div className="flex items-center justify-center gap-4 text-xs font-semibold text-muted-foreground">
+                        <a 
+                            href="https://github.com/samolubukun/Vocal-Vista" 
+                            target="_blank" 
+                            rel="noopener noreferrer"
+                            className="flex items-center gap-1.5 hover:text-primary transition-colors"
+                        >
+                            <Github size={14} />
+                            GitHub
+                        </a>
+                        <span>•</span>
+                        <a 
+                            href="https://github.com/samolubukun/Vocal-Vista/blob/main/CONTRIBUTING.md" 
+                            target="_blank" 
+                            rel="noopener noreferrer"
+                            className="hover:text-primary transition-colors"
+                        >
+                            Contributing
+                        </a>
+                        <span>•</span>
+                        <a 
+                            href="https://github.com/samolubukun/Vocal-Vista/blob/main/LICENSE" 
+                            target="_blank" 
+                            rel="noopener noreferrer"
+                            className="hover:text-primary transition-colors"
+                        >
+                            MIT License
+                        </a>
+                    </div>
 
                     <div className="w-16 h-px bg-border"></div>
 
