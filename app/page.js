@@ -719,25 +719,7 @@ export default function LandingPage() {
                             className="flex items-center gap-1.5 hover:text-primary transition-colors"
                         >
                             <Github size={14} />
-                            GitHub
-                        </a>
-                        <span>•</span>
-                        <a 
-                            href="https://github.com/samolubukun/Vocal-Vista/blob/main/CONTRIBUTING.md" 
-                            target="_blank" 
-                            rel="noopener noreferrer"
-                            className="hover:text-primary transition-colors"
-                        >
-                            Contributing
-                        </a>
-                        <span>•</span>
-                        <a 
-                            href="https://github.com/samolubukun/Vocal-Vista/blob/main/LICENSE" 
-                            target="_blank" 
-                            rel="noopener noreferrer"
-                            className="hover:text-primary transition-colors"
-                        >
-                            MIT License
+                            GitHub Repository
                         </a>
                     </div>
 
